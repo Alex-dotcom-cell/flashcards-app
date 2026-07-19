@@ -599,6 +599,105 @@
   "answer_letter": "a)",
   "answer_de": "Susi, vor 1 Stunde: Solange du so nicht weniger arbeitest als im Vertrag vereinbart, müsstest du rechtlich auf der sicheren Seite sein.",
   "answer_ru": "Сузи, 1 час назад: Пока ты работаешь не меньше часов, чем предусмотрено договором, с юридической точки зрения всё должно быть в порядке."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №2",
+  "number": "11.",
+  "question_de": "Jacqueline: Hallo Leute! Vor ein paar Monaten habe ich mit einer Ausbildung begonnen. Und jetzt bin ich schwanger… Was soll ich bloß machen?",
+  "question_ru": "Жаклин: Всем привет! Несколько месяцев назад я начала профессиональное обучение. А теперь я беременна… Что же мне делать?",
+  "answer_letter": "f)",
+  "answer_de": "Peter, vor 12 Stunden: Warum das denn? Es gibt doch heutzutage Möglichkeiten, das Kind unterzubringen, während man arbeitet. Können dich deine Eltern vielleicht unterstützen?",
+  "answer_ru": "Петер, 12 часов назад: Почему же? В наше время ведь есть возможности пристроить ребёнка, пока ты работаешь. Может быть, твои родители смогут тебе помочь?"
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №2",
+  "number": "12.",
+  "question_de": "Hans-Peter: Guten Abend, ich bin Ende 40 und mein Sohn ist inzwischen erwachsen. Jetzt möchte ich beruflich was ganz Neues machen und eine Ausbildung zum Steuerfachangestellten anfangen.",
+  "question_ru": "Ханс-Петер: Добрый вечер, мне около пятидесяти, и мой сын уже взрослый. Теперь я хочу полностью сменить профессию и начать обучение на налогового специалиста.",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №2",
+  "number": "13.",
+  "question_de": "Max: Hallo, ich mache momentan eine Ausbildung zum Einzelhandelskaufmann. Ich habe noch ein Jahr bis zum Abschluss und habe wirklich keine Lust mehr.",
+  "question_ru": "Макс: Привет, сейчас я прохожу обучение по профессии продавца в розничной торговле. До окончания учёбы мне остался ещё год, и у меня совсем пропало желание продолжать.",
+  "answer_letter": "b)",
+  "answer_de": "Julia, vor 1 Stunde: Rein rechtlich kannst du das nicht ohne Zustimmung deiner Eltern machen. Sie müssen die Kündigung sogar unterschreiben.",
+  "answer_ru": "Юлия, 1 час назад: С юридической точки зрения ты не можешь сделать это без согласия родителей. Они даже должны подписать заявление об увольнении."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №2",
+  "number": "13.",
+  "question_de": "Max: Hallo, ich mache momentan eine Ausbildung zum Einzelhandelskaufmann. Ich habe noch ein Jahr bis zum Abschluss und habe wirklich keine Lust mehr.",
+  "question_ru": "Макс: Привет, сейчас я прохожу обучение по профессии продавца в розничной торговле. До окончания учёбы мне остался ещё год, и у меня совсем пропало желание продолжать.",
+  "answer_letter": "b)",
+  "answer_de": "Julia, vor 1 Stunde: Damit Minderjährige die Ausbildung verlassen, müssen die Eltern eine Kündigung unterschreiben.",
+  "answer_ru": "Юлия, 1 час назад: Чтобы несовершеннолетний мог прекратить профессиональное обучение, родители должны подписать заявление об увольнении."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №3",
+  "number": "10.",
+  "question_de": "Som: Meine Kinder sind unter der Woche ganztags in der Kita, damit ich Vollzeit arbeiten kann. Jetzt soll ich in den nächsten Wochen samstags ins Büro kommen.",
+  "question_ru": "Сом: Мои дети по будням целый день находятся в детском саду, чтобы я мог(ла) работать полный рабочий день. Теперь в ближайшие недели я должен(должна) выходить на работу по субботам.",
+  "answer_letter": "e)",
+  "answer_de": "Alex, vor 30 Minuten: Der Samstag ist ein normaler Werktag und deshalb kann der Arbeitgeber anordnen, dass an diesem Tag auch gearbeitet wird.",
+  "answer_ru": "Алекс, 30 минут назад: Суббота считается обычным рабочим днём, поэтому работодатель может потребовать работать в этот день."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №3",
+  "number": "11.",
+  "question_de": "Reinhold: Ich arbeite seit zwölf Jahren 20 Stunden die Woche und würde jetzt gerne, weil die Kinder aus dem Haus sind, meine Arbeitszeit aufstocken und wieder Vollzeit arbeiten.",
+  "question_ru": "Райнхольд: Я уже двенадцать лет работаю по 20 часов в неделю и теперь, когда дети выросли и живут отдельно, хотел(а) бы увеличить рабочее время и снова работать полный день.",
+  "answer_letter": "d)",
+  "answer_de": "Ratna, vor 2 Stunden: Seit Kurzem haben Arbeitnehmer das Recht, eine befristete Zeit weniger zu arbeiten, aber das gilt bestimmt nicht rückwirkend. Soviel ich weiß, hast du also keinen Anspruch, in die Vollzeit zurückzukehren.",
+  "answer_ru": "Ратна, 2 часа назад: С недавнего времени работники имеют право временно работать меньше, но это правило не действует задним числом. Насколько я знаю, у тебя нет законного права снова перейти на полный рабочий день."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №3",
+  "number": "12.",
+  "question_de": "Mandy: Seit zwei Jahren arbeite ich Vollzeit in einem Unternehmen und dieser Job macht mir auch viel Spaß. Aus familiären Gründen würde ich gerne eine dreijährige Auszeit nehmen.",
+  "question_ru": "Мэнди: Уже два года я работаю полный рабочий день в одной компании, и эта работа мне очень нравится. По семейным обстоятельствам я хотела бы взять трёхлетний перерыв.",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №3",
+  "number": "13.",
+  "question_de": "Nici: Ich bekomme jetzt das zweite Kind und werde danach wahrscheinlich erst mal Teilzeit arbeiten.",
+  "question_ru": "Ники: Сейчас у меня родится второй ребёнок, и после этого я, скорее всего, сначала буду работать неполный рабочий день.",
+  "answer_letter": "a)",
+  "answer_de": "Thilo, vor 45 Minuten: In meinen Augen ist Familie das Wichtigste auf der Welt.",
+  "answer_ru": "Тило, 45 минут назад: По моему мнению, семья — самое важное в жизни."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №4",
+  "number": "10.",
+  "question_de": "Thia: Voll gemein, ich habe nur 25 Urlaubstage! Mein Freund hat hingegen 30 Tage im Jahr.",
+  "question_ru": "Тиа: Как несправедливо, у меня всего 25 дней отпуска! А у моего парня (друга) — 30 дней отпуска в год.",
+  "answer_letter": "a)",
+  "answer_de": "Cécile, vor 3 Stunden: Leider muss ich dich enttäuschen. Die Regelung ist gesetzeskonform. Das Minimum liegt sogar nur bei 20 Tagen.",
+  "answer_ru": "Сесиль, 3 часа назад: К сожалению, мне придётся тебя разочаровать. Это правило соответствует закону. Минимальный отпуск по закону составляет всего 20 дней."
 }
 
   
