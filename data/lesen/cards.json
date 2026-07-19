@@ -456,5 +456,150 @@
     "answer_letter": "b),",
     "answer_de": "Ohne Selbstdisziplin geht es nicht.",
     "answer_ru": "Без самодисциплины не обойтись."
-  }
+  },
+
+  {
+  "section": "LESEN TEIL 3 ",
+  "variant": "Variante №1-1",
+  "number": "10.",
+  "question_de": "Gabi: Ich hatte gerade Urlaub und gleich am ersten Urlaubstag wurde meine Kleine krank und ich musste sie vier Tage lang pflegen. Wenn ich im Urlaub krank werde, kann ich die Tage zurückbekommen.",
+  "question_ru": "Габи: У меня как раз был отпуск, и уже в первый день отпуска моя маленькая дочка заболела, и мне пришлось ухаживать за ней четыре дня. Если я заболею во время отпуска, я могу вернуть эти дни отпуска.",
+  "answer_letter": "d)",
+  "answer_de": "Elli, vor 3 Stunden: Wie du selbst schreibst, können im Krankheitsfall die Urlaubstage auf dein Urlaubskonto zurückgebucht werden. Du brauchst natürlich ein ärztliches Attest.",
+  "answer_ru": "Элли, 3 часа назад: Как ты сам пишешь, в случае болезни дни отпуска могут быть возвращены на твой отпускной счёт. Конечно, для этого нужна медицинская справка."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-1",
+  "number": "11.",
+  "question_de": "Charlotte: Ich konnte leider mal wieder nicht zur Arbeit gehen, weil mein Kind krank war. Als ich heute angerufen habe, hat mein Chef total überzogen reagiert und mir mit Kündigung gedroht, wenn ich mehr als einen Tag fehle. Das geht doch nicht, oder?",
+  "question_ru": "Шарлотта: К сожалению, я снова не смогла пойти на работу, потому что мой ребёнок заболел. Когда я сегодня позвонила, мой начальник очень резко отреагировал и пригрозил увольнением, если я буду отсутствовать больше одного дня. Так ведь нельзя, правда?",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-1",
+  "number": "12.",
+  "question_de": "Lars: Ich bin letzten Montag mit furchtbaren Kopfschmerzen aufgewacht und konnte nicht aufstehen.",
+  "question_ru": "Ларс: В прошлый понедельник я проснулся с ужасной головной болью и не смог встать.",
+  "answer_letter": "b)",
+  "answer_de": "Marion, vor 4 Stunden: Nein, vorher musst du erst mal eine Abmahnung bekommen.",
+  "answer_ru": "Марион, 4 часа назад: Нет, сначала ты должен получить официальное предупреждение."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-1",
+  "number": "13.",
+  "question_de": "Kamil: Gestern war ich krank. Als ich heute wieder im Büro war, wollte mein Chef direkt die Krankschreibung haben. Ich war immer der Meinung, die braucht man erst nach drei Tagen?",
+  "question_ru": "Камиль: Вчера я был болен. Когда я сегодня снова пришёл в офис, начальник сразу потребовал больничный лист. Я всегда думал, что больничный нужен только после трёх дней болезни?",
+  "answer_letter": "a)",
+  "answer_de": "Günther, vor 9 Stunden: Das kann man pauschal gar nicht so sagen. Wie das in deinem Unternehmen geregelt ist, steht in deinem Arbeitsvertrag.",
+  "answer_ru": "Гюнтер, 9 часов назад: На этот вопрос нельзя ответить однозначно. Как это регулируется в твоей компании, указано в твоём трудовом договоре."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-2",
+  "number": "10.",
+  "question_de": "Gabi: Ich hatte gerade Urlaub und gleich am ersten Urlaubstag wurde meine Kleine krank und ich musste sie vier Tage lang pflegen. Wenn ich im Urlaub krank werde, kann ich die Tage zurückbekommen.",
+  "question_ru": "Габи: У меня как раз был отпуск, и уже в первый день отпуска моя маленькая дочка заболела, и мне пришлось ухаживать за ней четыре дня. Если я заболею во время отпуска, я могу вернуть эти дни отпуска.",
+  "answer_letter": "d)",
+  "answer_de": "Elli, vor 3 Stunden: Wie du selbst schreibst, können im Krankheitsfall die Urlaubstage auf dein Urlaubskonto zurückgebucht werden.",
+  "answer_ru": "Элли, 3 часа назад: Как ты сам пишешь, в случае болезни дни отпуска могут быть возвращены на твой отпускной счёт."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-2",
+  "number": "11.",
+  "question_de": "Charlotte: Ich konnte leider mal wieder nicht zur Arbeit gehen, weil mein Kind krank war. Als ich heute angerufen habe, hat mein Chef total überzogen reagiert und mir mit Kündigung gedroht, wenn ich mehr als einen Tag fehle.",
+  "question_ru": "Шарлотта: К сожалению, я снова не смогла пойти на работу, потому что мой ребёнок заболел. Когда я сегодня позвонила, мой начальник слишком резко отреагировал и пригрозил увольнением, если я буду отсутствовать больше одного дня.",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-2",
+  "number": "12.",
+  "question_de": "Lars: Ich bin letzten Montag mit furchtbaren Kopfschmerzen aufgewacht und konnte nicht aufstehen.",
+  "question_ru": "Ларс: В прошлый понедельник я проснулся с ужасной головной болью и не смог встать.",
+  "answer_letter": "b)",
+  "answer_de": "Marion, vor 4 Stunden: Nein, vorher musst du erst mal eine Abmahnung bekommen.",
+  "answer_ru": "Марион, 4 часа назад: Нет, сначала ты должен получить официальное предупреждение."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-2",
+  "number": "13.",
+  "question_de": "Kamil: Gestern war ich krank. Als ich heute wieder im Büro war, wollte mein Chef direkt die Krankschreibung haben.",
+  "question_ru": "Камиль: Вчера я был болен. Когда я сегодня снова был в офисе, начальник сразу потребовал больничный лист.",
+  "answer_letter": "a)",
+  "answer_de": "Günther, vor 9 Stunden: Das kann man pauschal gar nicht so sagen. Wie das in deinem Unternehmen geregelt ist, steht in deinem Arbeitsvertrag.",
+  "answer_ru": "Гюнтер, 9 часов назад: На этот вопрос нельзя ответить однозначно. То, как это регулируется в твоей компании, указано в трудовом договоре."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-3",
+  "number": "10.",
+  "question_de": "Petra: Ich konnte leider mal wieder nicht zur Arbeit gehen, weil mein Kind krank war. Als ich heute angerufen habe, hat mein Chef total überzogen reagiert und mir mit Kündigung gedroht, wenn ich mehr als einen Tag fehle.",
+  "question_ru": "Петра: К сожалению, я снова не смогла пойти на работу, потому что мой ребёнок заболел. Когда я сегодня позвонила, мой начальник слишком резко отреагировал и пригрозил увольнением, если я буду отсутствовать больше одного дня.",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-3",
+  "number": "11.",
+  "question_de": "Giovanni: Ich bin letzten Montag mit furchtbaren Kopfschmerzen aufgewacht und konnte nicht aufstehen.",
+  "question_ru": "Джованни: В прошлый понедельник я проснулся с ужасной головной болью и не смог встать.",
+  "answer_letter": "b)",
+  "answer_de": "Gracia Maria, vor 4 Stunden: Nein, vorher musst du erst mal eine Abmahnung bekommen. Wenn du dann allerdings noch mal fehlst, ohne Bescheid zu sagen, musst du mit der Kündigung rechnen.",
+  "answer_ru": "Грасия Мария, 4 часа назад: Нет, сначала ты должен получить официальное предупреждение. Но если после этого ты снова не выйдешь на работу, не предупредив, тогда нужно быть готовым к увольнению."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-3",
+  "number": "12.",
+  "question_de": "Leo: Gestern war ich krank. Als ich heute wieder im Büro war, wollte mein Chef direkt die Krankschreibung haben.",
+  "question_ru": "Лео: Вчера я был болен. Когда я сегодня снова пришёл в офис, начальник сразу потребовал больничный лист.",
+  "answer_letter": "a)",
+  "answer_de": "Jose Cristobal, vor 9 Stunden: Das kann man pauschal gar nicht so sagen. Wie das in deinem Unternehmen geregelt ist, steht in deinem Arbeitsvertrag.",
+  "answer_ru": "Хосе Кристобаль, 9 часов назад: На этот вопрос нельзя ответить однозначно. То, как это регулируется в твоей компании, указано в твоём трудовом договоре."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №1-3",
+  "number": "13.",
+  "question_de": "Ines Maria: Ich hatte gerade Urlaub und gleich am ersten Urlaubstag wurde meine Kleine krank und ich musste sie vier Tage lang pflegen.",
+  "question_ru": "Инес Мария: У меня как раз был отпуск, и уже в первый день отпуска моя маленькая дочка заболела, и мне пришлось ухаживать за ней четыре дня.",
+  "answer_letter": "d)",
+  "answer_de": "Ilda, vor 3 Stunden: Wie du selbst schreibst, können im Krankheitsfall die Urlaubstage auf dein Urlaubskonto zurückgebucht werden. Du brauchst natürlich ab dem ersten Tag ein ärztliches Attest.",
+  "answer_ru": "Ильда, 3 часа назад: Как ты сам пишешь, в случае болезни дни отпуска могут быть возвращены на твой отпускной счёт. Конечно, тебе нужна медицинская справка уже с первого дня болезни."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №2",
+  "number": "10.",
+  "question_de": "Inka: Ich bin Auszubildende in einem Büro und muss immer pünktlich Feierabend machen, weil ich meinen einjährigen Sohn von der Krippe abholen muss.",
+  "question_ru": "Инка: Я прохожу профессиональное обучение в офисе и всегда должна вовремя заканчивать работу, потому что мне нужно забирать своего годовалого сына из яслей.",
+  "answer_letter": "a)",
+  "answer_de": "Susi, vor 1 Stunde: Solange du so nicht weniger arbeitest als im Vertrag vereinbart, müsstest du rechtlich auf der sicheren Seite sein.",
+  "answer_ru": "Сузи, 1 час назад: Пока ты работаешь не меньше часов, чем предусмотрено договором, с юридической точки зрения всё должно быть в порядке."
+}
+
+  
 ]
