@@ -698,6 +698,171 @@
   "answer_letter": "a)",
   "answer_de": "Cécile, vor 3 Stunden: Leider muss ich dich enttäuschen. Die Regelung ist gesetzeskonform. Das Minimum liegt sogar nur bei 20 Tagen.",
   "answer_ru": "Сесиль, 3 часа назад: К сожалению, мне придётся тебя разочаровать. Это правило соответствует закону. Минимальный отпуск по закону составляет всего 20 дней."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №4",
+  "number": "11.",
+  "question_de": "Marilena: Ich arbeite im Einzelhandel und bei uns gilt jede Woche ein anderer Dienstplan.",
+  "question_ru": "Марилена: Я работаю в розничной торговле, и у нас каждую неделю новый график работы.",
+  "answer_letter": "b)",
+  "answer_de": "Limit, vor 5 Stunden: Meines Wissens gibt es keine gesetzliche Regelung dafür, aber sprich doch einfach mit eurem Chef.",
+  "answer_ru": "Лимит, 5 часов назад: Насколько мне известно, специального закона по этому поводу нет, но просто поговори со своим начальником."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №4",
+  "number": "12.",
+  "question_de": "Hans: Ich habe nach der Genehmigung meines Urlaubs diesen gebucht und jetzt hat mein Chef gemerkt, dass ein anderer Kollege schon vorher zur selben Zeit Urlaub eingereicht hat.",
+  "question_ru": "Ханс: После того как мой отпуск был одобрен, я уже всё забронировал. Теперь начальник заметил, что другой коллега раньше подал заявление на отпуск на те же даты.",
+  "answer_letter": "f)",
+  "answer_de": "Michele, vor 6 Stunden: Das kann dein Chef nicht einfach so machen.",
+  "answer_ru": "Микеле, 6 часов назад: Твой начальник не может просто так это сделать."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №4",
+  "number": "13.",
+  "question_de": "Lisa: Ich mache zurzeit ein Pflichtpraktikum in einem Unternehmen und arbeite von Montag bis Freitag acht Stunden täglich. Jetzt soll ich nächsten Samstag auch noch kommen.",
+  "question_ru": "Лиза: Сейчас я прохожу обязательную практику в одной компании и работаю с понедельника по пятницу по восемь часов в день. Теперь я должна выйти ещё и в следующую субботу.",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №5",
+  "number": "10.",
+  "question_de": "Mikke: Heute hatte ich auf dem Weg zur Arbeit einen Unfall. Ich habe noch einen Umweg über der Kita gemacht, bin gestolpert und habe mir den Knöchel gebrochen.",
+  "question_ru": "Микке: Сегодня по дороге на работу со мной произошёл несчастный случай. Я сделал(а) небольшой крюк через детский сад, споткнулся(лась) и сломал(а) лодыжку.",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №5",
+  "number": "11.",
+  "question_de": "Ludmilla: Ich habe eine Abmahnung bekommen, weil ich regelmäßig zu spät zur Arbeit komme. Ich fahre immer rechtzeitig von zu Hause weg und finde dann bei der Firma keine Parkmöglichkeit.",
+  "question_ru": "Людмила: Я получил(а) официальное предупреждение, потому что регулярно опаздываю на работу. Я всегда вовремя выезжаю из дома, но возле фирмы не могу найти место для парковки.",
+  "answer_letter": "a)",
+  "answer_de": "Hans, vor 2 Stunden: Der Arbeitgeber hat eine Fürsorgepflicht und dazu gehört auch, dass er für Fahrzeuge der Mitarbeiter eine Unterbringungsmöglichkeit zu schaffen hat, aber nur, wenn das ohne zu großen Aufwand geht.",
+  "answer_ru": "Ханс, 2 часа назад: Работодатель обязан заботиться о своих сотрудниках, и это также может включать организацию парковочных мест для их автомобилей, но только если это не требует чрезмерных усилий."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №5",
+  "number": "12.",
+  "question_de": "Peter: Ich wollte heute Morgen mit der S-Bahn zur Arbeit fahren, aber diese ist wegen des Unwetters ausgefallen. So hatte ich keine Möglichkeit, ins Büro zu kommen.",
+  "question_ru": "Петер: Сегодня утром я хотел поехать на работу на городской электричке (S-Bahn), но её отменили из-за плохой погоды. Поэтому у меня не было возможности попасть в офис.",
+  "answer_letter": "f)",
+  "answer_de": "Alex, vor 45 Minuten: Als Arbeitnehmer musst du dafür sorgen, zum Job zu kommen. Wenn das nicht möglich ist, darfst du aber keine Abmahnung bekommen.",
+  "answer_ru": "Алекс, 45 минут назад: Как работник ты обязан самостоятельно позаботиться о том, чтобы добраться до работы. Но если это действительно невозможно, тебе не должны объявлять официальное предупреждение."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №5",
+  "number": "13.",
+  "question_de": "Ingo: Immer das Gleiche. Der Bus kommt zu spät, steht im Stau oder fällt aus.",
+  "question_ru": "Инго: Всегда одно и то же. Автобус опаздывает, стоит в пробке или вообще отменяется.",
+  "answer_letter": "d)",
+  "answer_de": "Jacqueline, vor 30 Minuten: Du bist dafür verantwortlich, rechtzeitig an deinem Arbeitsplatz zu erscheinen. Wie du das machst, ist deine Sache.",
+  "answer_ru": "Жаклин, 30 минут назад: Ты сам(а) отвечаешь за то, чтобы вовремя приходить на работу. Каким образом ты этого добьёшься — это твоё дело."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №6",
+  "number": "10.",
+  "question_de": "Claudia: Ich muss während der Arbeit eine Uniform tragen. Mir ist es unangenehm, die schon morgens in der Bahn anzuhaben, und ich möchte mich lieber im Hotel umziehen.",
+  "question_ru": "Клаудия: Во время работы я должна носить униформу. Мне неприятно ехать в ней уже утром в поезде, поэтому я предпочла бы переодеваться на работе.",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №6",
+  "number": "11.",
+  "question_de": "Maisel: Gestern war ich für einen Tag bei einem Kunden in Norddeutschland. Ich bin mit dem Zug gefahren und habe während der Fahrt gelesen.",
+  "question_ru": "Майзель: Вчера я на один день ездил(а) к клиенту в Северную Германию. Я ехал(а) поездом и во время поездки читал(а).",
+  "answer_letter": "f)",
+  "answer_de": "Winfried, vor 25 Minuten: Das ist ein schwieriges Thema. Wenn du während der Reise zum Beispiel deinen Termin vorbereitest oder mit dem Laptop ein Protokoll schreibst, ist das Arbeitszeit.",
+  "answer_ru": "Винфрид, 25 минут назад: Это непростой вопрос. Если во время поездки ты, например, готовишься к встрече или пишешь на ноутбуке отчёт, это считается рабочим временем."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №6",
+  "number": "12.",
+  "question_de": "Cristof: Ich war am Wochenende auf einer Fortbildung, die für meine Arbeit relevant war. Ich wollte mir jetzt einen Urlaubstag gutschreiben lassen, aber meine Chefin sagt, das sei meine private Angelegenheit, da sie die Fortbildung nicht angeordnet hat.",
+  "question_ru": "Кристоф: На выходных я был(а) на курсе повышения квалификации, который был полезен для моей работы. Теперь я хотел(а), чтобы мне зачли один день отпуска, но начальница говорит, что это моё личное дело, потому что она не направляла меня на это обучение.",
+  "answer_letter": "e)",
+  "answer_de": "Yvonne, vor 7 Stunden: Wenn du selbst entscheidest, eine Fortbildung zu besuchen, und das vorher nicht mit deinem Arbeitgeber absprichst, ist das reines Privatvergnügen.",
+  "answer_ru": "Ивонна, 7 часов назад: Если ты сам(а) решил(а) пройти обучение и заранее не согласовал(а) это с работодателем, то это считается исключительно твоим личным делом."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №6",
+  "number": "13.",
+  "question_de": "Samira: Ich fahre morgens mit dem Fahrrad in die Firma, bin immer pünktlich um 9.00 Uhr da und mache mich dann fertig.",
+  "question_ru": "Самира: По утрам я езжу на работу на велосипеде, всегда приезжаю ровно к 9:00 и затем переодеваюсь.",
+  "answer_letter": "a)",
+  "answer_de": "Andres, vor 8 Minuten: Wenn du in Sportkleidung in die Firma kommst und dich dort noch umziehst, ist das Privatsache.",
+  "answer_ru": "Андрес, 8 минут назад: Если ты приходишь на работу в спортивной одежде и переодеваешься уже там, это твоё личное дело."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №7",
+  "number": "10.",
+  "question_de": "Torsten: Wir hatten neulich im Büro eine Diskussion darüber, ab wann man in Rente gehen kann. Ich dachte immer, man muss bis 67 arbeiten.",
+  "question_ru": "Торстен: Недавно у нас в офисе была дискуссия о том, с какого возраста можно выходить на пенсию. Я всегда думал(а), что нужно работать до 67 лет.",
+  "answer_letter": "e)",
+  "answer_de": "Jörg, vor 5 Stunden: Für alle, die nach 1964 geboren sind, gilt, dass sie bis 67 Jahre arbeiten müssen.",
+  "answer_ru": "Йорг, 5 часов назад: Для всех, кто родился после 1964 года, установлен пенсионный возраст 67 лет."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №7",
+  "number": "11.",
+  "question_de": "Hella: Meine Rente wird ja nicht so berauschend sein, vor allem, weil ich wegen meiner zwei Kinder einige Jahre nicht oder nur Teilzeit gearbeitet habe.",
+  "question_ru": "Хелла: Моя пенсия, скорее всего, не будет особенно большой, прежде всего потому, что из-за двух детей я несколько лет либо вообще не работала, либо работала только неполный рабочий день.",
+  "answer_letter": "X",
+  "answer_de": "Keine Antwort.",
+  "answer_ru": ""
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №7",
+  "number": "12.",
+  "question_de": "Petra: Mein Mann geht in zwei Jahren in Rente. Ich müsste noch vier Jahre arbeiten.",
+  "question_ru": "Петра: Мой муж выйдет на пенсию через два года. А мне нужно работать ещё четыре года.",
+  "answer_letter": "d)",
+  "answer_de": "Jonas, vor 2 Stunden: Man hat das Recht, früher als mit 67 Jahren in Rente zu gehen, aber man muss Abschläge in Kauf nehmen.",
+  "answer_ru": "Йонас, 2 часа назад: Человек имеет право выйти на пенсию раньше 67 лет, но при этом придётся согласиться на уменьшение размера пенсии."
+},
+
+{
+  "section": "LESEN TEIL 3",
+  "variant": "Variante №7",
+  "number": "13.",
+  "question_de": "Leni: Ich bin ja noch jung und denke überhaupt noch nicht an die Rente. Aber es wird ja immer wieder gesagt, dass die normale Rente irgendwann nicht mehr ausreichen wird.",
+  "question_ru": "Лени: Я ещё молод(а) и совсем не думаю о пенсии. Но постоянно говорят, что обычной государственной пенсии в будущем будет недостаточно.",
+  "answer_letter": "b)",
+  "answer_de": "Jana, vor 34 Minuten: Auch Firmen helfen, für die Zukunft vorzusorgen, denn man kann gar nicht früh genug damit anfangen.",
+  "answer_ru": "Яна, 34 минуты назад: Компании тоже помогают позаботиться о будущем, ведь начинать делать это никогда не рано."
 }
 
   
