@@ -60,3 +60,9 @@ document.getElementById("home").onclick = () => {
 current = 0;
 render();
 };
+
+// перейти в конец
+document.getElementById("end").onclick = () => {
+    current = cards.length - 1;
+    render();
+};
